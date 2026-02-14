@@ -1,0 +1,20 @@
+{
+  "country": "France",
+  "date_start": "2026-04-12",
+  "date_end": "2026-04-20",
+  "cities": [
+    "Paris"
+  ],
+  "style": "mixed",
+  "must_do": [
+    "ocean views",
+    "hike",
+    "caffe",
+    "walks",
+    "beautiful views"
+  ],
+  "dont_want": [
+    "crowded areas",
+    "bad transportation"
+  ]
+}
